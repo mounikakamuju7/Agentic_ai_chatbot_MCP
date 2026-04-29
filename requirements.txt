@@ -1,0 +1,12 @@
+streamlit
+PyMuPDF
+python-docx
+python-pptx
+pandas
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pydantic
+groq
